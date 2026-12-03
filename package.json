@@ -1,0 +1,11 @@
+{
+  "name": "vaultly",
+  "version": "1.0.0",
+  "description": "A private, end-to-end encrypted password manager with passkeys and authenticator codes. No build step.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/core.test.js"
+  },
+  "license": "MIT"
+}
